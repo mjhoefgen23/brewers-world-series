@@ -23,7 +23,6 @@ The pitch records came from MLB Statcast through [Baseball Savant](https://baseb
 | `analysis.R` | Data preparation and calculations |
 | `statcast_combined.csv`, `mlb_pitching_2026.csv` | Pitch data and pitching lines used by the project |
 | `www/` | Images used by the dashboard |
-| `START-HERE-final-project-workspace.qmd` | Walk-through of the analysis |
 | `final-project.Rproj` | RStudio project file |
 
 To work with the source, download the repository and keep these files together. Open `final-project.Rproj` in RStudio and render `Final-Project-Dashboard.qmd`. The source requires R, Quarto with dashboard support, and the R packages `knitr`, `rmarkdown`, `dplyr`, `tidyr`, `ggplot2`, `plotly`, `bslib`, `htmltools` and `base64enc`. The project ZIP also includes a standalone `Final-Project-Dashboard.html` that opens without R.
