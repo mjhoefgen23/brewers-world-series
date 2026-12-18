@@ -1,0 +1,1019 @@
+---
+title: "BREWERS 2026 POSTSEASON ⚾ | Created by: Michael Hoefgen"
+format:
+  dashboard:
+    orientation: columns
+    scrolling: false
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{=html}
+<style>
+/* Quarto supplies the tabs. The current page uses the available window height. */
+:root {
+  --navy:#12284b; --gold:#ffc52f; --blue:#245681; --ink:#193453;
+  --muted:#455e76; --line:#d4e0ea; --pale:#edf4fa; --paper:#f3f6fa;
+  --type:15px; --bar:52px; --gap:11px; --side:192px;
+}
+html, body.quarto-dashboard {
+  width:100%!important; height:100%!important; margin:0!important; padding:0!important;
+  min-height:0!important; background:var(--paper); color:var(--ink);
+}
+body.quarto-dashboard {display:block!important;}
+#quarto-dashboard-header, .quarto-dashboard .quarto-dashboard-content {
+  font:400 var(--type)/1.33 Arial,"Helvetica Neue",sans-serif;
+  font-variant-numeric:tabular-nums; box-sizing:border-box;
+}
+#quarto-dashboard-header {
+  position:fixed!important; inset:0 0 auto 0; height:var(--bar)!important;
+  background:var(--navy); border-bottom:.2em solid var(--gold); z-index:50;
+}
+#quarto-dashboard-header .navbar, #quarto-dashboard-header .navbar-container {
+  display:flex!important; align-items:center!important; flex-flow:row nowrap!important;
+  padding:0!important; min-height:0!important; height:100%!important; width:100%!important;
+  min-width:0; max-width:none!important; margin:0!important; background:transparent!important;
+  font-size:inherit!important; box-shadow:none!important;
+}
+#quarto-dashboard-header .navbar-container {padding-inline:1.05em!important;justify-content:space-between;gap:.65em;}
+#quarto-dashboard-header :is(.navbar-brand-container,.navbar-title,.navbar-title-text) {
+  display:flex; min-width:0; overflow:visible; white-space:nowrap; align-items:center;
+  margin:0!important; padding:0!important; font-size:inherit!important; max-width:none!important;
+}
+#quarto-dashboard-header .navbar-title-text a {
+  color:white!important; font-size:1em; text-decoration:none; font-weight:700; line-height:1.25;
+}
+#quarto-dashboard-header .navbar-toggler {display:none!important;}
+#quarto-dashboard-header #dashboard-collapse, #quarto-dashboard-header .navbar-nav {
+  display:flex!important; flex:0 0 auto!important; flex-flow:row nowrap!important;
+  padding:0!important; margin:0!important; align-items:stretch; height:100%!important;
+  max-height:none!important; overflow:visible!important; gap:.18em; font-size:inherit;
+}
+#quarto-dashboard-header .nav-item {display:flex;align-items:stretch;min-width:0;}
+#quarto-dashboard-header .nav-link {
+  display:flex!important; align-items:center; justify-content:center; color:#fff!important;
+  font-size:.95em!important; line-height:1.1; font-weight:600; min-width:0;
+  padding:.12em .8em 0!important; text-align:center; white-space:nowrap;
+}
+#quarto-dashboard-header .nav-link.active {
+  color:var(--gold)!important; box-shadow:inset 0 -.21em var(--gold);background:#203e66;
+}
+#quarto-dashboard-header .nav-link:focus-visible,
+.mil button:focus-visible,.mil a:focus-visible,.mil-menu button:focus-visible {
+  outline:3px solid #339dc6; outline-offset:1px;
+}
+body.quarto-dashboard .quarto-dashboard-content.mil-ready {
+  position:fixed!important; inset:var(--bar) 0 0 0!important;
+  height:auto!important; width:auto!important; min-height:0!important; max-height:none!important;
+  margin:0!important; padding:var(--gap)!important; display:grid!important;
+  grid-template-columns:var(--side) minmax(0,1fr)!important; grid-template-rows:minmax(0,1fr)!important;
+  gap:var(--gap)!important; background:var(--paper); overflow:visible!important;
+}
+.mil-ready > .bslib-sidebar-layout {display:none!important;}
+body .mil-ready > .mil-menu {grid-area:1 / 1!important;}
+body.quarto-dashboard .mil-ready > .tab-content {
+  grid-area:1 / 2!important; display:block!important; position:relative; height:100%!important;
+  min-height:0!important; width:100%; margin:0!important; padding:0!important;
+  min-width:0; overflow:visible!important; border:0!important;
+}
+body.quarto-dashboard .mil-ready .tab-content > .dashboard-page.active {
+  position:absolute!important; inset:0!important; display:block!important;
+  height:100%!important; width:100%!important; padding:0!important; margin:0!important;
+  min-width:0; min-height:0; overflow:visible!important; visibility:visible; opacity:1;
+}
+.mil-ready .tab-content > .dashboard-page:not(.active), .mil [hidden] {display:none!important;}
+.mil-ready .dashboard-page > :not(.mil):not(script):not(style) {display:none!important;}
+body.quarto-dashboard .mil-ready .dashboard-page > .mil {
+  display:grid!important; height:100%!important; width:100%!important;
+  max-width:none; min-height:0; min-width:0; padding:0!important; margin:0!important;
+  align-content:stretch; gap:var(--gap)!important; overflow:visible!important;
+  grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr);
+}
+.mil, .mil-menu {color:var(--ink); font:400 var(--type)/1.32 Arial,"Helvetica Neue",sans-serif;
+  text-align:left; font-variant-numeric:tabular-nums; min-width:0;}
+.mil *, .mil-menu * {box-sizing:border-box;}
+.mil :is(h2,h3,h4,p,figure,ul,table),.mil-menu p {margin:0; padding:0;}
+.mil :is(h2,h3,h4) {line-height:1.19; color:var(--navy); font-weight:700; border:none; text-transform:none;}
+.mil h2 {font-size:1.52em;letter-spacing:-.022em;}
+.mil h3 {font-size:1.075em;}
+.mil :is(p,li) {font-size:1em;}
+.mil .minor, .mil-menu .minor {font-size:.865em;line-height:1.27;color:var(--muted);}
+.mil a {color:#0a5584; text-decoration:underline; text-underline-offset:2px;}
+.mil .eyebrow, .mil-menu .eyebrow {font-size:.785em;letter-spacing:.085em;text-transform:uppercase;font-weight:700;color:var(--blue);}
+.mil .box {border:1px solid var(--line);border-radius:.72em; background:white; min-width:0;min-height:0;display:block;}
+.mil .pad {padding:.87em;min-width:0;min-height:0;}
+.mil .heading,.mil .terms h3 {
+  padding:.56em .84em; font-weight:700; background:var(--navy);color:var(--gold);
+  border-radius:.6em .6em 0 0; font-size:1.035em;line-height:1.22;
+}
+.mil .grid2,.mil .grid3,.mil .explore,.mil .hero {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:var(--gap); min-width:0; min-height:0; align-items:stretch;
+}
+.mil .grid3 {grid-template-columns:repeat(3,minmax(0,1fr));}
+.mil .lead {
+  border-left:.27em solid var(--gold); background:#fff7db; padding:.49em .75em;
+  color:var(--navy); font-size:.93em;line-height:1.32; font-weight:400; display:block;
+}
+.mil-menu {
+  display:flex;flex-direction:column;gap:.66em;min-height:0;align-self:start;
+  background:white; padding:.73em;border-radius:.72em;border:1px solid var(--line);
+}
+.mil-menu .eyebrow {padding:.37em 0 .25em .2em;}
+.mil-menu .pitcher-face-btn {
+  width:100%;padding:.43em .45em; font-size:inherit; font-family:inherit; line-height:1.23;
+  display:flex;align-items:center; gap:.55em; text-align:left; background:#fbfdff;
+  color:var(--navy); border:1px solid #cbd7e4; border-radius:.51em;cursor:pointer;
+}
+.mil-menu .pitcher-face-btn:hover {border-color:#9e7012;}
+.mil-menu .pitcher-face-btn.active {
+  background:var(--navy);border-color:var(--navy);color:white;box-shadow:inset .28em 0 var(--gold);
+}
+.mil-menu .pitcher-face-btn b {display:block;font-size:.92em;line-height:1.17;white-space:nowrap;}
+.mil-menu .pitcher-face-btn small {display:block;font-size:.81em; font-weight:500; margin-top:.14em;}
+.mil-menu button.active small {color:var(--gold);}
+.mil-menu .pitcher-face-btn img {width:2.82em;height:2.82em;border-radius:50%;object-fit:cover;background:#ebf1f9;flex-shrink:0;}
+.mil-menu .all-five {justify-content:space-between;padding:.77em .68em;}
+.mil-menu .all-five small {margin:0; font-size:.93em;font-weight:700;}
+.mil-menu .minor {padding:.36em .2em;}
+/* Introduction */
+body.quarto-dashboard .mil-ready #introduction > .mil {
+  grid-template-rows:minmax(max-content,1fr) auto auto auto;
+}
+.mil .hero {grid-template-columns:1.45fr 1fr;gap:0;background:var(--navy);border-color:var(--navy);color:#fff;}
+.mil .hero-copy {padding:1.12em 1.34em;display:flex;flex-direction:column;justify-content:center;gap:.56em;}
+.mil .hero-copy h2 {color:var(--gold);font-size:1.13em;letter-spacing:.003em;}
+.mil .hero-copy h3 {color:white;font-size:2.03em;letter-spacing:-.035em;}
+.mil .hero-copy p {font-size:.965em;line-height:1.35;}
+.mil .hero-copy a {color:var(--gold);}
+.mil .hero figure {position:relative; min-width:0; min-height:0;}
+.mil .hero figure img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%;border-radius:0 .7em .7em 0;}
+.mil .section-title {font-size:1.27em;}
+.mil .question {border-top:.23em solid var(--gold); display:flex;flex-direction:column;gap:.42em;}
+.mil .question h3 {font-size:1.01em;line-height:1.21;}
+.mil .question p {font-size:.91em;line-height:1.29;}
+.mil .question p b {color:var(--blue);}
+.mil .cleaning {padding:.71em .95em;display:grid;gap:.34em;}
+.mil .cleaning ul {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3em 1.9em;padding-left:1.27em;
+  color:var(--ink);font-size:.9em;line-height:1.27;
+}
+.mil .cleaning li::marker {color:var(--blue);}
+/* Both analysis tabs */
+body.quarto-dashboard .mil-ready :is(#pitching-wpa,#count-contact) > .mil {display:block!important;}
+.mil .pitcher-view {
+  height:100%; width:100%;min-width:0;min-height:0; display:grid;
+  grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);
+  gap:var(--gap);align-content:stretch;align-items:stretch;
+}
+.mil .pitcher-view > * {grid-column:1/-1;}
+.mil .pitcher-view > h2 {grid-column:1;grid-row:1;align-self:center;}
+.mil .pitcher-view .subhead {grid-column:2;grid-row:1;align-self:center;text-align:right;font-size:.93em;color:var(--muted);}
+.mil .stats {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.54em;min-width:0;}
+.mil .stat {
+  display:flex;flex-direction:column;align-items:center; justify-content:center;
+  gap:.14em;background:white; padding:.55em .22em;min-width:0;color:var(--navy);
+  border:1px solid var(--line);border-radius:.56em;line-height:1.12;
+}
+.mil .stat:first-child {background:var(--navy);border-color:var(--navy);color:white;}
+.mil .stat span {font-size:.89em;font-weight:600;}
+.mil .stat b {font-size:1.59em;font-weight:750;line-height:1.08;}
+.mil .stat:first-child b {color:var(--gold);}
+.mil .stat small {font-size:.79em;color:var(--muted);}
+.mil .explore {grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);}
+.mil :is(.explore,.detail) > .box {display:grid;grid-template-rows:auto minmax(0,1fr);grid-template-columns:minmax(0,1fr);}
+.mil :is(.explore,.detail) > .box > .pad {display:flex;flex-direction:column;gap:.55em;min-height:0;min-width:0;padding:.74em;}
+.mil :is(.explore,.detail) > .box > .pad > * {flex:0 0 auto;}
+.mil :is(.explore,.detail) > .box > .pad > .chart {
+  position:relative; display:block; min-height:0;min-width:0;width:100%;flex:1 1 0;overflow:visible;
+}
+.mil .chart .plotly.html-widget {
+  position:absolute!important;inset:0!important;display:block!important;
+  width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;
+  max-width:none!important;max-height:none!important;padding:0!important;margin:0!important;
+}
+.mil :is(.explore,.detail) > .box > .pad > :is(.leader-wrap,.mix-wrap) {
+  display:block;flex:1 1 0;min-height:0;min-width:0;
+}
+.mil table {border-collapse:collapse;width:100%;height:100%;line-height:1.2;font-size:.94em;color:var(--ink);}
+.mil table :is(td,th) {padding:.32em .45em;text-align:right;vertical-align:middle;border:0;border-bottom:1px solid var(--line);}
+.mil table :is(td,th):first-child, .mil table .textleft {text-align:left;}
+.mil table thead th {font-size:.95em;color:var(--navy);background:var(--pale);font-weight:700;height:2.62em;}
+.mil .negative {color:#9f332a;}
+.mil .pitch-winner {background:#fff8de;}
+.mil .bartrack {display:block;background:#e3ebf3;height:.39em;margin-top:.37em;border-radius:.22em;}
+.mil .bartrack i {display:block;height:100%;background:var(--blue);border-radius:inherit;}
+.mil .mix {table-layout:fixed;font-size:.93em;}
+.mil .mix :is(td,th) {padding:.23em .25em;}
+.mil .mix thead th:nth-child(4),.mil .mix thead th:nth-child(5) {text-align:center;}
+.mil .mix tbody td {white-space:nowrap;}
+.mil .mix tbody th {line-height:1.06;}
+.mil .mix tfoot td {border:0;padding:.18em .25em;height:1.64em;}
+.mil .distribution {display:grid;grid-template-columns:minmax(0,1fr) 2.8em;gap:.15em;align-items:center;color:var(--navy);}
+.mil .distribution span {font-size:.87em;font-weight:600;text-align:right;}
+.mil .distribution svg {display:block;width:100%;height:auto;aspect-ratio:4.05;max-height:3em;min-height:1.45em;}
+.mil .mix tbody:has(tr:nth-child(7)) .distribution svg {max-height:2.22em;}
+.mil .distribution svg path:has(+ .mean-line) {vector-effect:non-scaling-stroke;stroke-width:3.1px;}
+.mil .distribution svg .mean-line {vector-effect:non-scaling-stroke;stroke-width:1.8px;}
+.mil .ticks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-right:3.78em;font-size:.78em;color:var(--muted);}
+.mil .ticks span:first-child {text-align:left;}
+.mil .ticks span:nth-child(2) {text-align:center;}
+.mil .ticks span:last-child {text-align:right;}
+.mil .violin-key i {display:inline-block;width:2.6px;height:1em;vertical-align:middle;background:#b62030;margin:0 .36em .08em .12em;}
+/* Count and contact */
+#count-contact .mil .pitcher-view {grid-template-rows:auto auto auto minmax(0,1fr);row-gap:.54em;}
+.mil .compare .pad {padding:.61em .88em;}
+.mil .compare h3 {font-size:1em;line-height:1.16;}
+.mil .rate-row {
+  display:grid;grid-template-columns:2.4em minmax(0,1fr) 3.8em 4.7em;gap:.6em;
+  align-items:center;font-size:.95em;line-height:1.14;margin-top:.35em;
+}
+.mil .rate-row .bartrack {height:.74em;margin:0;}
+.mil .rate-row .bartrack i {background:var(--navy);}
+.mil .rate-row + .rate-row .bartrack i {background:#e8a817;}
+.mil .rate-row b, .mil .rate-row small {text-align:right;white-space:nowrap;}
+.mil .rate-row small {font-size:.91em;color:var(--muted);}
+.mil .stats.trio {grid-template-columns:repeat(3,minmax(0,1fr));}
+.mil .trio .stat {background:var(--pale);border:0;color:var(--navy);padding:.4em .15em;}
+.mil .trio .stat span {font-size:.83em;white-space:nowrap;}
+.mil .trio .stat b {color:var(--navy);font-size:1.3em;}
+.mil .contact-legend {display:flex;justify-content:center;align-items:center;gap:1.12em;}
+.mil .contact-legend button {
+  display:flex;align-items:center;gap:.43em; padding:.06em .12em; margin:0;
+  font:inherit; font-size:.84em; line-height:1.16;cursor:pointer; white-space:nowrap;
+  background:transparent;border:none;color:var(--ink);
+}
+.mil .contact-legend button i {display:inline-block;width:.78em;height:.78em;border-radius:50%;background:#297ca1;}
+.mil .contact-legend button:nth-child(2) i {background:#d77d13;}
+.mil .contact-legend button:nth-child(3) i {transform:rotate(45deg);background:#9b253c;border-radius:0;}
+.mil .contact-legend button[aria-pressed="false"] {opacity:.64;text-decoration:line-through;}
+.mil .contact-legend button:disabled {opacity:.47;cursor:default;}
+.mil .hit-note {font-size:.87em;}
+/* Definitions and sources */
+.mil .page-title {font-size:1.22em;letter-spacing:.045em;background:var(--navy);color:var(--gold);text-align:center;
+  padding:.6em .4em; text-transform:uppercase; border-radius:.55em;}
+.mil .terms {grid-auto-rows:minmax(0,1fr);}
+.mil .terms .box {display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr);}
+.mil .terms h3 {font-size:1.06em;padding:.78em .82em;}
+.mil .terms p {line-height:1.4;padding:.87em .95em;align-self:center;font-size:1.025em;}
+.mil .credits {grid-template-columns:1.16fr 1fr;align-items:start;}
+.mil .credits .pad {padding:1.04em;}
+.mil .prose {font-size:1em;line-height:1.4;display:block;}
+.mil .prose > * + *, .mil .ai p+p {margin-top:.88em;}
+.mil .prose code {font-family:Consolas,"Liberation Mono",monospace;font-size:.9em;color:#234f78;background:#edf4fa;}
+.mil .prose .ai {display:block;border-left:.25em solid var(--gold);background:#f6f9fc;padding:.78em .95em;}
+.mil .refs p {padding-left:1.52em;text-indent:-1.52em;overflow-wrap:anywhere;}
+.mil .refs p+p {margin-top:1.04em;}
+/* Narrow displays use a horizontal pitcher strip and a vertical plot pair. */
+.mil-portrait #quarto-dashboard-header .navbar-container {
+  flex-direction:column!important;align-items:stretch!important;justify-content:center!important;gap:.13em;
+  padding:.28em .3em 0!important;
+}
+.mil-portrait #quarto-dashboard-header .navbar-brand-container {justify-content:center;}
+.mil-portrait #quarto-dashboard-header .navbar-title-text a {font-size:.95em;}
+.mil-portrait #quarto-dashboard-header #dashboard-collapse,
+.mil-portrait #quarto-dashboard-header .navbar-nav {width:100%!important;height:auto!important;flex:1 1 0!important;justify-content:space-around;gap:0;}
+.mil-portrait #quarto-dashboard-header .nav-link {font-size:.84em!important;padding:0 .22em!important;}
+.mil-portrait body.quarto-dashboard .quarto-dashboard-content.mil-ready {
+  grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto minmax(0,1fr)!important;
+}
+.mil-portrait body .mil-ready > .tab-content {grid-area:2 / 1!important;}
+.mil-portrait .mil-menu {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0;border:0;gap:.24em;background:transparent;}
+.mil-portrait .mil-menu .minor,.mil-portrait .mil-menu .eyebrow {display:none;}
+.mil-portrait .mil-menu .pitcher-face-btn {flex-direction:column;gap:.12em;justify-content:center;padding:.25em .05em;min-width:0;}
+.mil-portrait .mil-menu .pitcher-face-btn b {font-size:.72em;}
+.mil-portrait .mil-menu .pitcher-face-btn small {font-size:.68em;white-space:nowrap;}
+.mil-portrait .mil-menu .pitcher-face-btn img {width:2.3em;height:2.3em;}
+.mil-portrait .mil-menu .all-five b {font-size:.93em;}
+.mil-portrait .mil-menu .all-five small {font-size:.83em;}
+.mil-portrait .mil-menu .pitcher-face-btn.active {box-shadow:inset 0 -.22em var(--gold);}
+.mil-portrait .mil .hero {grid-template-columns:1.6fr 1fr; align-content:center;}
+.mil-portrait .mil .hero-copy {padding:.9em;}
+.mil-portrait .mil .hero-copy h3 {font-size:1.42em;}
+.mil-portrait .mil .hero-copy h2 {font-size:.99em;}
+.mil-portrait .mil .hero-copy p {font-size:.91em;line-height:1.27;}
+.mil-portrait .mil .hero figure img {object-position:51% 52%;}
+.mil-portrait .mil .questions,.mil-portrait .mil .credits,
+.mil-portrait .mil .cleaning ul {grid-template-columns:minmax(0,1fr);}
+.mil-portrait .mil .question {padding:.64em .8em;gap:.26em;border-top:1px solid var(--line);border-left:.25em solid var(--gold);}
+.mil-portrait .mil .question h3 {font-size:.98em;}
+.mil-portrait .mil .terms {grid-template-columns:repeat(2,minmax(0,1fr));}
+.mil-portrait .mil .terms > :last-child {grid-column:1/-1;}
+.mil-portrait .mil .terms h3 {font-size:1em;padding:.58em .72em;}
+.mil-portrait .mil .terms p {font-size:1em;line-height:1.3;padding:.7em;}
+.mil-portrait .mil .credits {align-content:start;}
+.mil-portrait .mil .credits .pad {padding:.85em;}
+.mil-portrait .mil .prose {line-height:1.29;font-size:.97em;}
+.mil-portrait .mil .prose > * + *,.mil-portrait .mil .refs p+p {margin-top:.56em;}
+.mil-portrait .mil .explore, .mil-portrait .mil .detail {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);}
+.mil-portrait .mil .pitcher-view > h2 {font-size:1.21em;}
+.mil-portrait .mil .pitcher-view .subhead {font-size:.84em;}
+.mil-portrait .mil .stats {gap:.26em;}
+.mil-portrait .mil .stat span {font-size:.8em;}
+.mil-portrait .mil .stat b {font-size:1.24em;}
+.mil-portrait .mil .trio .stat {padding:.25em 0;}
+.mil-portrait .mil .trio .stat b {font-size:1.07em;}
+.mil-portrait .mil .compare h3 {font-size:.87em;}
+.mil-portrait .mil .compare .pad {padding:.53em;}
+.mil-portrait .mil .rate-row {font-size:.87em;grid-template-columns:1.85em minmax(0,1fr) 3.28em 4.02em;gap:.27em;}
+.mil-portrait .mil :is(.explore,.detail) > .box > .pad {gap:.34em;padding:.45em .52em;}
+.mil-portrait .mil .heading {font-size:.98em;padding:.4em .7em;}
+.mil-portrait .mil table {font-size:.87em;}
+.mil-portrait .mil .mix {font-size:.85em;}
+.mil-portrait .mil .mix :is(td,th) {padding:.17em .15em;}
+.mil-portrait .mil .mix thead th {height:2em;}
+.mil-portrait .mil .minor {font-size:.805em;}
+.mil-portrait .mil .lead {font-size:.855em;padding:.38em .65em;}
+.mil-portrait .mil .hit-note {font-size:.82em;}
+.mil-portrait .mil .detail {grid-template-rows:minmax(0,.93fr) minmax(0,1.07fr);}
+.mil-portrait .mil .explore {grid-template-rows:minmax(0,.87fr) minmax(0,1.13fr);}
+.mil-portrait .mil .mix tbody:has(tr:nth-child(7)) .distribution svg {max-height:1.94em;}
+.mil-portrait .mil .distribution svg path:has(+ .mean-line) {stroke-width:2.2px;}
+.mil-portrait .mil .distribution svg .mean-line {stroke-width:1.3px;}
+@media print {
+  @page {size:landscape; margin:.25in;}
+  * {print-color-adjust:exact; -webkit-print-color-adjust:exact;}
+}
+</style>
+<script>
+// Leave the R/Quarto widgets in the document and give each visible plot
+// the actual size of its own card. Hidden tabs have no meaningful dimensions.
+function dashboardGeometry(width, height) {
+  const portrait = width / height < 1.04;
+  const scale = portrait
+    ? Math.min(width / 490, height / 1010, 1.35)
+    : Math.min(width / 1220, height / 658, 1.45);
+  return { portrait, unit: 15 * scale };
+}
+function chartGeometry(kind, w, h, unit) {
+  const factor = Math.min(1.25,unit / 15, w / 300, h / 156);
+  const px = n => Math.max(1, Math.round(factor * n));
+  const margin = kind === 'contact' ? [54,14,12,44] :
+    kind === 'location' ? [50,13,35,44] : [81,16,9,42];
+  return {width:w, height:h, autosize:false,
+    margin:{l:px(margin[0]),r:px(margin[1]),t:px(margin[2]),b:px(margin[3]),autoexpand:false},
+    'xaxis.automargin':false, 'yaxis.automargin':false,
+    'xaxis.tickfont.size':px(11.5), 'yaxis.tickfont.size':px(11.5),
+    'xaxis.title.font.size':px(12), 'yaxis.title.font.size':px(12),
+    'legend.font.size':px(11.7), 'font.size':px(12),
+    'showlegend':kind==='location'};
+}
+let milFrame = 0;
+let milCurrentUnit = 15;
+const lastSize = new WeakMap();
+function fitBrewersCharts(force) {
+  const plotly = window.Plotly;
+  if (!plotly) return;
+  document.querySelectorAll('.dashboard-page.active .pitcher-view:not([hidden]) .chart').forEach(cell => {
+    const graph = cell.querySelector('.plotly.html-widget');
+    const w = cell.clientWidth, h = cell.clientHeight;
+    if (!graph || !graph.data || !graph.layout || w < 10 || h < 10) return;
+    const kind = cell.classList.contains('contact-chart') ? 'contact' :
+                 cell.classList.contains('count-chart') ? 'count' : 'location';
+    if (kind === 'contact') {
+      cell.parentElement.querySelectorAll('.contact-legend button').forEach(b => {
+        const trace = graph.data.find(series => series.name === b.dataset.trace);
+        b.disabled = !trace;
+        b.setAttribute('aria-pressed', String(!!trace && trace.visible !== false && trace.visible !== 'legendonly'));
+      });
+    }
+    const signature = [w,h,milCurrentUnit].join('-');
+    if (!force && signature === lastSize.get(cell) &&
+        graph.layout.width===w && graph.layout.height===h) return;
+    lastSize.set(cell,signature);
+    const geometry = chartGeometry(kind,w,h,milCurrentUnit);
+    plotly.relayout(graph,geometry);
+  });
+}
+function setDashboardSize(unit,portrait) {
+  const r=document.documentElement;
+  milCurrentUnit=unit;
+  r.classList.toggle('mil-portrait',portrait);
+  r.style.setProperty('--type',unit+'px');
+  r.style.setProperty('--bar',Math.round(unit*(portrait ? 4.5 : 3.55))+'px');
+  r.style.setProperty('--gap',Math.max(2,Math.round(unit*(portrait ? .57 : .75)))+'px');
+  r.style.setProperty('--side',Math.round(unit*12.95)+'px');
+}
+function contentFits(unit) {
+  const root=document.querySelector('.mil-ready');
+  const page=root && root.querySelector('.dashboard-page.active > .mil');
+  if (!page) return true;
+  const bottom=page.getBoundingClientRect().bottom;
+  const right=page.getBoundingClientRect().right;
+  const header=document.querySelector('#quarto-dashboard-header .navbar-container');
+  if (header && header.scrollWidth>header.clientWidth+2) return false;
+  if (header) {
+    const brand=header.querySelector('.navbar-title-text a');
+    const tabs=header.querySelector('.navbar-nav');
+    if (brand && tabs) {
+      const a=brand.getBoundingClientRect(), b=tabs.getBoundingClientRect();
+      if (a.right>window.innerWidth || b.right>window.innerWidth+1 ||
+          (a.bottom>b.top+1 && a.right>b.left+1)) return false;
+    }
+  }
+  const menu=root.querySelector('.mil-menu');
+  if (menu && menu.getBoundingClientRect().bottom>window.innerHeight-1) return false;
+  if (menu && Array.from(menu.querySelectorAll('button')).some(b => b.scrollWidth>b.clientWidth+2)) return false;
+  const items=page.querySelectorAll('.box,.stats,.stat,.question,.minor,.hero-copy,.prose,.cleaning,.heading,.mix-wrap,.leader-wrap,.rate-row,.chart,.contact-legend,.lead,.subhead');
+  for (const el of items) {
+    if (!el.getClientRects().length) continue;
+    const rect=el.getBoundingClientRect();
+    if (rect.right>right+1 || rect.bottom>bottom+1) return false;
+    if (el.classList.contains('chart')) {
+      if (el.clientHeight < unit * 10.2) return false;
+    } else if (!el.querySelector('.chart') &&
+        (el.scrollHeight>el.clientHeight+2 || el.scrollWidth>el.clientWidth+2)) {
+      return false;
+    }
+  }
+  return true;
+}
+function arrangeDashboard() {
+  milFrame=0;
+  const size=dashboardGeometry(window.innerWidth,window.innerHeight);
+  // Account for differences in installed fonts and browser text settings.
+  let unit=size.unit;
+  setDashboardSize(unit,size.portrait);
+  for (let i=0; i<12 && !contentFits(unit); i++) {
+    unit*=.953;
+    setDashboardSize(unit,size.portrait);
+  }
+  fitBrewersCharts(true);
+}
+function resizeBrewersCharts() {
+  if (milFrame) window.cancelAnimationFrame(milFrame);
+  milFrame=window.requestAnimationFrame(arrangeDashboard);
+}
+function selectPitcher(key) {
+  document.querySelectorAll('.pitcher-face-btn').forEach(function(button) {
+    const chosen=button.dataset.target===key;
+    button.classList.toggle('active',chosen);
+    button.setAttribute('aria-pressed',String(chosen));
+  });
+  document.querySelectorAll('.pitcher-view').forEach(function(view) {
+    view.hidden=view.dataset.pitcher!==key;
+  });
+  resizeBrewersCharts();
+}
+function startBrewersDashboard() {
+  const workspace=document.querySelector('.quarto-dashboard-content');
+  if (!workspace || workspace.classList.contains('mil-ready')) return;
+  const menu=workspace.querySelector('.mil-menu');
+  const deck=workspace.querySelector('.tab-content');
+  if (!deck || !menu) return;
+  // A single grid puts the same control strip at the side or above the charts.
+  deck.querySelectorAll('.dashboard-page').forEach(panel => {
+    const content=panel.querySelector('.mil');
+    if (content && content.parentElement!==panel) panel.appendChild(content);
+  });
+  workspace.append(menu,deck);
+  workspace.classList.add('mil-ready');
+  selectPitcher('ALL');
+  if (window.ResizeObserver) {
+    const observer=new ResizeObserver(() => fitBrewersCharts(false));
+    deck.querySelectorAll('.chart').forEach(el=>observer.observe(el));
+  }
+  if (document.fonts) document.fonts.ready.then(resizeBrewersCharts);
+  deck.addEventListener('click',e=>{
+    const b=e.target.closest('.contact-legend button');
+    if (!b || b.disabled || !window.Plotly) return;
+    const graph=b.closest('.pad').querySelector('.contact-chart .plotly');
+    if (!graph || !graph.data) return;
+    const index=graph.data.findIndex(tr=>tr.name===b.dataset.trace);
+    if (index<0) return;
+    const visible=b.getAttribute('aria-pressed')!=='true';
+    b.setAttribute('aria-pressed',String(visible));
+    window.Plotly.restyle(graph,{visible:visible},[index]);
+  });
+}
+document.addEventListener('DOMContentLoaded',startBrewersDashboard);
+document.addEventListener('shown.bs.tab',resizeBrewersCharts);
+window.addEventListener('load',resizeBrewersCharts);
+window.addEventListener('resize',resizeBrewersCharts);
+window.addEventListener('orientationchange',resizeBrewersCharts);
+window.addEventListener('hashchange',resizeBrewersCharts);
+window.addEventListener('popstate',resizeBrewersCharts);
+if (window.visualViewport) window.visualViewport.addEventListener('resize',resizeBrewersCharts);
+
+</script>
+```
+
+```{r}
+#| label: setup
+#| include: false
+library(htmltools)
+library(bslib)
+library(ggplot2)
+library(plotly)
+library(tidyr)
+library(base64enc)
+source("analysis.R", local = TRUE)
+
+# The named fields in each short HTML block come from this project's local data.
+# This keeps the prose and the values together, including the sample sizes.
+fill_block <- function(template, ...) {
+  values <- list(...)
+  for (key in names(values)) {
+    template <- gsub(paste0("{{", key, "}}"), as.character(values[[key]]),
+                     template, fixed = TRUE)
+  }
+  HTML(template)
+}
+img_uri <- function(file) {
+  path <- file.path("www", file)
+  stopifnot(file.exists(path))
+  mime <- if (grepl("png$", file)) "image/png" else "image/jpeg"
+  base64enc::dataURI(file = path, mime = mime)
+}
+signed <- function(x) sprintf("%+.3f", x)
+pct <- function(x) sprintf("%.1f%%", floor(x * 1000 + 0.5000001) / 10)
+num <- function(x) format(x, big.mark = ",", scientific = FALSE, trim = TRUE)
+keys <- c("ALL", lines$key)
+get_lines <- function(key) if (key == "ALL") lines else lines[lines$key == key, ]
+get_name <- function(rows) if (nrow(rows) > 1) "All top 5 pitchers" else rows$full_name
+view <- function(key, ...) {
+  div(class = "pitcher-view", "data-pitcher" = key,
+      hidden = if (key != "ALL") "hidden" else NULL, ...)
+}
+stat <- function(label, value, detail = NULL) {
+  div(class = "stat", tags$span(label), tags$b(value),
+      if (!is.null(detail)) tags$small(detail))
+}
+fraction_stat <- function(label, n, total) {
+  stat(label, pct(n / total), paste(n, "of", total))
+}
+
+# Preserve Statcast's play types in tooltips, including errors and runner outs.
+# The zone is an illustration. The actual call is represented by the point color.
+display_result <- function(ev, desc) {
+  label <- ifelse(ev == "", desc, ev)
+  label <- gsub("_", " ", label, fixed = TRUE)
+  paste0(toupper(substr(label, 1, 1)), substring(label, 2))
+}
+build_strike_zone <- function(df) {
+  plot_df <- df |>
+    filter(thrown, !is.na(plate_x), !is.na(plate_z)) |>
+    mutate(outcome = factor(type, levels = c("B", "S", "X"),
+                            labels = c("Ball / HBP", "Strike", "In Play")),
+           display_name = paste(sub(".*, ", "", player_name), sub(",.*", "", player_name)),
+           result_label = display_result(ev, description))
+  plot_ly(
+    data = plot_df, x = ~plate_x, y = ~plate_z, color = ~outcome,
+    colors = c("Ball / HBP" = "seagreen", "Strike" = "firebrick", "In Play" = "dodgerblue"),
+    type = "scatter", mode = "markers",
+    marker = list(opacity = 0.76, size = 7, line = list(color = "white", width = 0.5)),
+    text = ~paste0("<b>", display_name, "</b> · ", game_date,
+      "<br>", pitch_name, " · ", sprintf("%.1f", release_speed), " mph · ",
+      release_spin_rate, " rpm<br>", balls, "–", strikes, " · ", result_label,
+      "<br>WPA ", signed(wpa)),
+    hoverinfo = "text",
+    hoverlabel = list(bgcolor = "#12284B", bordercolor = "#FFC52F", font = list(color = "white", size = 12))
+  ) |>
+    layout(
+      dragmode = FALSE, plot_bgcolor = "#E5DFD5", paper_bgcolor = "white",
+      margin = list(l = 42, r = 10, t = 38, b = 36),
+      legend = list(orientation = "h", x = 0.5, y = 1.005, xanchor = "center", font = list(size = 12, color = "#12284B")),
+      xaxis = list(title = list(text = "Horizontal Location (ft)", font = list(size = 12, color = "#12284B")), range = c(-3.2, 3.2), fixedrange = TRUE, zeroline = FALSE, showgrid = FALSE),
+      yaxis = list(title = list(text = "Height Above Ground (ft)", font = list(size = 12, color = "#12284B")), range = c(-2.05, 5.45), fixedrange = TRUE, zeroline = FALSE, showgrid = FALSE),
+      shapes = list(
+        list(type = "path", path = "M -0.708 0.35 L 0.708 0.35 L 0.708 0.15 L 0 -0.05 L -0.708 0.15 Z", fillcolor = "white", line = list(color = "black", width = 1.5), layer = "below"),
+        list(type = "rect", x0 = -2.8, x1 = -1.21, y0 = -0.1, y1 = 4.6, line = list(color = "white", width = 2.5, dash = "dash"), layer = "below"),
+        list(type = "rect", x0 = 1.21, x1 = 2.8, y0 = -0.1, y1 = 4.6, line = list(color = "white", width = 2.5, dash = "dash"), layer = "below"),
+        list(type = "rect", x0 = -0.83, x1 = 0.83, y0 = 1.5, y1 = 3.5, fillcolor = "rgba(255, 255, 255, 0.35)", line = list(color = "#12284B", width = 2.5), layer = "below"),
+        list(type = "line", x0 = -0.277, x1 = -0.277, y0 = 1.5, y1 = 3.5, line = list(color = "#8e9baa", width = 1)),
+        list(type = "line", x0 = 0.277, x1 = 0.277, y0 = 1.5, y1 = 3.5, line = list(color = "#8e9baa", width = 1)),
+        list(type = "line", x0 = -0.83, x1 = 0.83, y0 = 2.167, y1 = 2.167, line = list(color = "#8e9baa", width = 1)),
+        list(type = "line", x0 = -0.83, x1 = 0.83, y0 = 2.833, y1 = 2.833, line = list(color = "#8e9baa", width = 1))
+      ),
+      annotations = list(
+        list(x = -2.0, y = 0.15, text = "RHH", showarrow = FALSE, font = list(color = "#536479", size = 10)),
+        list(x = 2.0, y = 0.15, text = "LHH", showarrow = FALSE, font = list(color = "#536479", size = 10))
+      )
+    ) |>
+    config(scrollZoom = FALSE, displayModeBar = FALSE, responsive = TRUE)
+}
+
+# Each mini violin shares a horizontal scale with the rest of its column.
+# Scale each row to the same peak height. Usage is shown separately.
+# Adding the exact mean to the grid lets us end the red mark inside the curve.
+axis_limits <- function(values, step, pad) {
+  c(floor((min(values) - pad) / step), ceiling((max(values) + pad) / step)) * step
+}
+axis_labels <- function(limits) {
+  paste0('<div class="ticks">', paste0('<span>',
+    format(c(limits[1], mean(limits), limits[2]), trim = TRUE, scientific = FALSE),
+    '</span>', collapse = ''), '</div>')
+}
+build_violin <- function(values, limits, metric) {
+  values <- values[is.finite(values)]
+  n <- length(values)
+  stopifnot(n > 0)
+  mu <- mean(values)
+  pos <- function(t) 6 + (t - limits[1]) / diff(limits) * 188
+  mx <- pos(mu)
+  fill <- if (metric == "mph") "#ffc942" else "#7db8df"
+  if (n < 3 || diff(range(values)) == 0) {
+    shape <- paste(sprintf('<circle cx="%.3f" cy="24" r="5" fill="%s" stroke="#16375a" stroke-width="1.4"/>',
+                           pos(values), fill), collapse = "")
+    half <- if (n == 1) 4 else 7
+  } else {
+    # A Gaussian kernel with a minimum bandwidth keeps narrow pitches readable.
+    bandwidth <- max(if (metric == "mph") 0.40 else 28, 1.06 * sd(values) * n^(-0.2))
+    x <- sort(c(seq(max(limits[1], min(values) - 2.7 * bandwidth),
+                    min(limits[2], max(values) + 2.7 * bandwidth), length.out = 121), mu))
+    density <- rowMeans(exp(-0.5 * (outer(x, values, "-") / bandwidth)^2))
+    radius <- 19 * density / max(density)
+    radius[c(1, length(radius))] <- 0
+    coords <- paste(sprintf("%.3f,%.3f", c(pos(x), rev(pos(x))),
+                            c(24 - radius, 24 + rev(radius))), collapse = " ")
+    shape <- sprintf('<polygon points="%s" fill="%s" stroke="#16375a" stroke-width="1.5" stroke-linejoin="round"/>',
+                     coords, fill)
+    half <- min(13.5, max(3, radius[which.min(abs(x - mu))] * 0.78))
+  }
+  mean_line <- sprintf('<path d="M%.3f %.3f V%.3f" stroke="#ffffff" stroke-width="3.6"/><path class="mean-line" d="M%.3f %.3f V%.3f" stroke="#b62030" stroke-width="2.2"/>',
+                       mx, 24 - half, 24 + half, mx, 24 - half, 24 + half)
+  sprintf(paste0('<svg class="vplot" data-unit="%s" data-n="%d" data-mean="%.8f" data-lo="%g" data-hi="%g" ',
+    'viewBox="0 0 200 48" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">',
+    '<path d="M6 0V48 M100 0V48 M194 0V48" stroke="#d7e2ec" stroke-width="1"/>%s%s</svg>'),
+    metric, n, mu, limits[1], limits[2], shape, mean_line)
+}
+
+# Compare mutually exclusive groups, so the five bars sum to the displayed WPA.
+build_count_plot <- function(df) {
+  ct <- count_groups(df) |>
+    mutate(label = as.character(stage),
+           counts = c("0–0", "0–1, 0–2, 1–2", "1–1, 2–2",
+                      "1–0, 2–0, 2–1, 3–0, 3–1", "3–2"),
+           fill_color = if_else(added < 0, "#b84332", "#173e67"))
+  bound <- max(abs(ct$added), .05)
+  plot_ly(ct, x = ~added, y = ~label, type = "bar", orientation = "h",
+          marker = list(color = ~fill_color), text = ~signed(added),
+          textposition = "outside", cliponaxis = FALSE,
+          textfont = list(size = 12, color = "#12284B"),
+          hovertext = ~paste0("<b>", label, "</b><br>", counts, "<br>",
+                              records, " records · WPA ", signed(added)),
+          hoverinfo = "text", hoverlabel = list(bgcolor = "#12284B",
+            font = list(color = "white")), showlegend = FALSE) |>
+    layout(dragmode = FALSE, paper_bgcolor = "white", plot_bgcolor = "white",
+           margin = list(l = 78, r = 14, t = 8, b = 46), bargap = .38,
+           xaxis = list(title = list(text = "Total WPA", font = list(size = 12)),
+             range = c(min(0, min(ct$added) - .30 * bound), max(ct$added) + .36 * bound),
+             fixedrange = TRUE, zeroline = TRUE, zerolinecolor = "#12284B",
+             gridcolor = "#e1e8f0", nticks = 5),
+           yaxis = list(title = "", fixedrange = TRUE, type = "category",
+             categoryorder = "array", categoryarray = rev(ct$label),
+             tickfont = list(size = 12, color = "#12284B"))) |>
+    config(scrollZoom = FALSE, displayModeBar = FALSE, responsive = TRUE)
+}
+
+# Use the full range of recorded contact. The gold rectangle is the project's
+# reference region, independent of Statcast's speed-dependent barrel classifier.
+build_contact_plot <- function(df) {
+  bb <- df |>
+    filter(batted) |>
+    mutate(tier = case_when(barrel ~ "Barrel", hard ~ "Other 95+ mph", TRUE ~ "Below 95 mph"),
+           display_name = paste(sub(".*, ", "", player_name), sub(",.*", "", player_name)),
+           result_label = display_result(ev, description))
+  palette <- c("Below 95 mph" = "#297ca1", "Other 95+ mph" = "#d77d13", "Barrel" = "#9b253c")
+  chart <- plot_ly()
+  for (level in names(palette)) {
+    z <- bb[bb$tier == level, ]
+    if (!nrow(z)) next
+    # The play result and the two chart coordinates are enough on hover.
+    who <- if (n_distinct(bb$pitcher) > 1) paste0(sub(",.*", "", z$player_name), " · ") else ""
+    hover <- paste0("<b>", who, z$result_label, "</b><br>",
+                    sprintf("%.1f", z$launch_speed), " mph · ", z$launch_angle, "°")
+    chart <- add_trace(chart, x = z$launch_angle, y = z$launch_speed, name = level,
+      type = "scatter", mode = "markers", marker = list(color = unname(palette[level]),
+      size = if (level == "Barrel") 11 else 8, opacity = .86,
+      symbol = if (level == "Barrel") "diamond" else "circle",
+      line = list(color = "white", width = .7)), text = hover, hoverinfo = "text",
+      hovertemplate = "%{text}<extra></extra>",
+      hoverlabel = list(bgcolor = "#12284B", font = list(color = "white")))
+  }
+  chart |>
+    layout(dragmode = FALSE, hovermode = "closest", showlegend = FALSE,
+      plot_bgcolor = "#f5f8fb", paper_bgcolor = "white",
+      margin = list(l = 54, r = 14, b = 44, t = 12, autoexpand = FALSE),
+      xaxis = list(range = c(-85, 85), fixedrange = TRUE, zeroline = FALSE, automargin = FALSE,
+        tickvals = seq(-75, 75, 25), gridcolor = "#dfe7ef",
+        title = list(text = "Launch angle (degrees)", font = list(size = 12))),
+      yaxis = list(range = c(20, 130), fixedrange = TRUE, zeroline = FALSE, automargin = FALSE,
+        tickvals = seq(20, 120, 20), gridcolor = "#dfe7ef",
+        title = list(text = "Exit velocity (mph)", font = list(size = 12))),
+      shapes = list(
+        list(type = "rect", x0 = 10, x1 = 30, y0 = 95, y1 = 130,
+             layer = "below", fillcolor = "rgba(255,197,47,0.27)",
+             line = list(color = "#be7d18", width = 1.2, dash = "dot")),
+        list(type = "line", x0 = -85, x1 = 85, y0 = 95, y1 = 95, layer = "below",
+             line = list(color = "#12284B", width = 1.2, dash = "dot")))) |>
+    config(scrollZoom = FALSE, displayModeBar = FALSE, responsive = TRUE)
+}
+```
+
+## {.sidebar width="198px"}
+
+```{r}
+#| label: pitcher-menu
+# The ranking doubles as a selector. Names, order, and totals come from analysis.R.
+btn_html <- r"---(
+<button type="button" class="pitcher-face-btn" data-target="{{key}}" aria-pressed="false" onclick="selectPitcher('{{key}}')" title="{{name}}">
+  <img src="{{photo}}" alt=""><span><b>{{rank}}. {{surname}}</b><small>{{wpa}} WPA</small></span>
+</button>)---"
+buttons <- vapply(seq_len(nrow(lines)), function(i) {
+  x <- lines[i, ]
+  as.character(fill_block(btn_html, key = x$key, name = x$full_name,
+    photo = img_uri(paste0(x$key, ".png")), rank = x$rank_no,
+    surname = x$surname, wpa = signed(x$wpa_total)))
+}, character(1))
+menu_html <- r"---(
+<div class="mil-menu" role="group" aria-label="Pitcher selection">
+  <div class="eyebrow">Top 5 by WPA</div>
+  <button type="button" class="pitcher-face-btn all-five active" data-target="ALL" aria-pressed="true" onclick="selectPitcher('ALL')"><b>All top 5</b><small>{{total}}</small></button>
+  {{buttons}}
+  <p class="minor">Click a pitcher to filter the charts on both analysis tabs.</p>
+</div>)---"
+div(fill_block(menu_html, total = signed(sum(lines$wpa_total)),
+               buttons = paste(buttons, collapse = "\n")))
+```
+
+# Introduction
+
+## Column
+
+```{r}
+#| label: introduction
+intro_html <- r"---(
+<section class="hero box">
+  <div class="hero-copy">
+    <h2>🏆 Milwaukee Brewers 2026 World Series Champions 🏆</h2>
+    <h3>Five arms behind the title</h3>
+    <p>The Milwaukee Brewers have won their first World Series in franchise history! The combination of a relentless offense and dominant pitching mixed with lock-down defense and blazing speed proved to be too much for the rest of the league to handle. The Brew Crew went an astounding 11-2 in the postseason, including the sweep of back-to-back champions.</p>
+    <p>This dashboard focuses on the top 5 Brewers pitchers by WPA. The pitch-by-pitch data comes from MLB Statcast through <a href="https://baseballsavant.mlb.com/statcast_search" target="_blank" rel="noopener">Baseball Savant</a>.</p>
+  </div>
+  <figure><img src="{{celebration}}" alt="The Milwaukee Brewers celebrate with the World Series trophy"></figure>
+</section>
+<h2 class="section-title">Research Questions</h2>
+<div class="grid3 questions">
+  <section class="box pad question">
+    <div class="eyebrow">01 &nbsp; / &nbsp; Pitching &amp; WPA</div>
+    <h3>Which five Brewers pitchers had the highest total win probability added (WPA) in the 2026 postseason?</h3>
+    <p><b>{{leader}} led with {{leader_wpa}} WPA.</b> {{rest}} followed. Together they added {{total_wpa}} WPA in {{ip}} innings.</p>
+  </section>
+  <section class="box pad question">
+    <div class="eyebrow">02 &nbsp; / &nbsp; Pitching &amp; WPA</div>
+    <h3>Which pitch type contributed the most WPA for each pitcher, and how often did he throw it?</h3>
+    <p><b>Sinkers led for Ashby, Gasser and Hall.</b> Four-seam fastballs led for Megill and Misiorowski. Ashby’s {{sinker_n}} sinkers ({{sinker_share}} of his pitches) added {{sinker_wpa}} WPA.</p>
+  </section>
+  <section class="box pad question">
+    <div class="eyebrow">03 &nbsp; / &nbsp; Count &amp; Contact</div>
+    <h3>How did strikeout and hard-hit rates differ after a first-pitch strike (0–1) versus a first-pitch ball (1–0)?</h3>
+    <p><b>The strikeout rate was higher after 0–1</b> ({{ks}} vs. {{kb}}). The hard-hit rate was lower ({{hs}} vs. {{hb}}).</p>
+  </section>
+</div>
+<section class="box cleaning">
+  <h3>Data Cleaning</h3>
+  <ul><li>Filtered data to include only Brewers postseason appearances and selected the variables that would help tell my story fully.</li><li>Created brewers_wpa by adjusting home win expectancy change for top/bottom of each inning to rank pitchers success.</li><li>Made pitch outcomes and play outcomes more readable</li><li>Labeled play outcomes as hard-hit, line drive, etc.</li></ul>
+</section>)---"
+overall <- metrics(lines)
+cmp <- compare_starts(lines$pitcher)
+div(class = "mil", fill_block(intro_html,
+  celebration = img_uri("celebration.jpeg"), leader = lines$full_name[1],
+  leader_wpa = signed(lines$wpa_total[1]),
+  rest = paste0(paste(lines$full_name[2:4], collapse = ", "), " and ", lines$full_name[5]),
+  total_wpa = signed(overall$wpa), ip = overall$innings,
+  sinker_wpa = signed(best_pitch$pitch_wpa[1]), sinker_n = best_pitch$uses[1],
+  sinker_share = pct(best_pitch$usage[1]),
+  ks = pct(cmp$k[1] / cmp$pa[1]), kb = pct(cmp$k[2] / cmp$pa[2]),
+  hs = pct(cmp$hh[1] / cmp$bbe[1]), hb = pct(cmp$hh[2] / cmp$bbe[2])))
+```
+
+# Pitching & WPA
+
+## Column
+
+```{r}
+#| label: pitching-and-wpa
+# Give the denominator for each pitch and put its name beside its WPA.
+leader_row <- r"---(
+<tr><th scope="row">{{rank}}. {{name}}<span class="bartrack" aria-hidden="true"><i style="width:{{scale}}"></i></span></th>
+<td><b>{{wpa}}</b></td><td class="textleft">{{pitch}}</td><td>{{n}} / {{total}}<br><b>{{share}}</b></td><td><b>{{pitch_wpa}}</b></td></tr>)---"
+leader_table <- r"---(
+<div class="leader-wrap">
+<table aria-label="Pitcher WPA and each pitcher's leading pitch type">
+<thead><tr><th scope="col">Pitcher</th><th scope="col">Total<br>WPA</th><th scope="col" class="textleft">Leading pitch</th><th scope="col">Usage</th><th scope="col">Pitch<br>WPA</th></tr></thead>
+<tbody>{{rows}}</tbody></table></div>
+<p class="lead spacer"><b>Ashby’s sinker stood out.</b> Its {{sinker}} WPA topped the postseason total of each of the other four pitchers.</p>
+<p class="minor spacer">Usage shows how often each pitcher threw his leading pitch. Total WPA depends on workload and game situation.</p>)---"
+mix_row <- r"---(
+<tr class="{{winner}}">
+  <th scope="row">{{pitch}}</th><td>{{n}}</td><td>{{share}}</td>
+  <td><div class="distribution">{{velocity}}<span>{{speed}}</span></div></td>
+  <td><div class="distribution">{{rotation}}<span>{{spin}}</span></div></td>
+  <td class="{{color}}"><b>{{wpa}}</b></td>
+</tr>)---"
+mix_table <- r"---(
+<p class="lead"><b>{{pitch}}</b> led with {{wpa}} WPA on {{n}} of {{total}} pitches ({{share}}).</p>
+<div class="mix-wrap">
+<table class="mix" aria-label="Pitch usage, velocity, spin and WPA">
+  <colgroup><col style="width:18%"><col style="width:6%"><col style="width:10%"><col style="width:27.5%"><col style="width:27.5%"><col style="width:11%"></colgroup>
+  <thead><tr><th scope="col">Pitch type</th><th scope="col">N</th><th scope="col">Usage</th><th scope="col">Velocity (mph)</th><th scope="col">Spin (rpm)</th><th scope="col">WPA</th></tr></thead>
+  <tbody>{{rows}}</tbody>
+  <tfoot><tr><td colspan="3"></td><td>{{speed_ticks}}</td><td>{{spin_ticks}}</td><td></td></tr></tfoot>
+</table></div>
+<p class="minor violin-key"><i></i> Red lines mark the means. Wider sections show where pitches cluster. Dots show one or two pitches.</p>)---"
+ranking <- function() {
+  rows <- vapply(seq_len(nrow(best_pitch)), function(i) {
+    a <- best_pitch[i, ]
+    as.character(fill_block(leader_row, rank = a$rank_no, name = a$full_name,
+      scale = pct(a$wpa_total / max(best_pitch$wpa_total)), wpa = signed(a$wpa_total),
+      pitch = a$pitch_name, n = a$uses, total = a$n_thrown, share = pct(a$usage),
+      pitch_wpa = signed(a$pitch_wpa)))
+  }, character(1))
+  fill_block(leader_table, rows = paste(rows, collapse = ""),
+             sinker = signed(best_pitch$pitch_wpa[1]))
+}
+pitch_mix <- function(id) {
+  z <- filter(arsenal, pitcher == id)
+  measures <- filter(velocity_and_spin, pitcher == id)
+  speeds <- filter(measures, measure == "release_speed")
+  spins <- filter(measures, measure == "release_spin_rate")
+  speed_limits <- axis_limits(speeds$value, 2, 1)
+  spin_limits <- axis_limits(spins$value, 100, 60)
+  rows <- vapply(seq_len(nrow(z)), function(i) {
+    a <- z[i, ]
+    as.character(fill_block(mix_row, winner = if (i == 1) "pitch-winner" else "",
+      pitch = a$pitch_name, n = a$uses, share = pct(a$usage),
+      speed = sprintf("%.1f", a$mph), spin = num(round(a$rpm)),
+      velocity = build_violin(speeds$value[speeds$pitch_name == a$pitch_name], speed_limits, "mph"),
+      rotation = build_violin(spins$value[spins$pitch_name == a$pitch_name], spin_limits, "rpm"),
+      wpa = signed(a$pitch_wpa), color = if (a$pitch_wpa < 0) "negative" else ""))
+  }, character(1))
+  fill_block(mix_table, pitch = z$pitch_name[1], wpa = signed(z$pitch_wpa[1]),
+             n = z$uses[1], total = sum(z$uses), share = pct(z$usage[1]),
+             speed_ticks = axis_labels(speed_limits), spin_ticks = axis_labels(spin_limits),
+             rows = paste(rows, collapse = ""))
+}
+zone_note <- r"---(
+<p class="minor">Catcher’s view of {{n}} pitches. Hover for pitch details. The grid is a guide. Each batter’s strike zone varies.</p>)---"
+auto_note <- r"---(
+<p class="minor auto-note">Misiorowski’s automatic ball (−0.008 WPA) counts toward his total but has no pitch type or location.</p>)---"
+pitching_view <- function(key) {
+  selected <- get_lines(key)
+  df <- filter(top, pitcher %in% selected$pitcher)
+  s <- metrics(selected)
+  view(key,
+    h2(get_name(selected)),
+    p(class = "subhead", "Which pitchers and pitches added the most win probability?"),
+    div(class = "stats",
+        stat("Total WPA", signed(s$wpa)), stat("Innings", s$innings),
+        stat("ERA", sprintf("%.2f", s$era)), stat("Strikeouts", s$k),
+        stat("BAA", sub("^0", "", sprintf("%.3f", s$baa))), stat("WHIP", sprintf("%.2f", s$whip))),
+    div(class = "explore",
+      div(class = "box",
+          h3(class = "heading", "Pitch location"),
+          div(class = "pad", div(class = "chart location-chart", build_strike_zone(df)),
+              fill_block(zone_note, n = num(s$pitches)),
+              if (any(!df$thrown)) HTML(auto_note))),
+      div(class = "box",
+          h3(class = "heading", if (key == "ALL") "WPA leaders and their top pitches" else "Pitch mix, velocity and spin"),
+          div(class = "pad",
+            if (key == "ALL") ranking() else pitch_mix(selected$pitcher)))))
+}
+div(class = "mil", lapply(keys, pitching_view))
+```
+
+# Count & Contact
+
+## Column
+
+```{r}
+#| label: count-and-contact
+compare_html <- r"---(
+<div class="grid2 compare spacer">
+  <section class="box pad">
+    <h3>Strikeouts per completed plate appearance</h3>
+    <div class="rate-row"><strong>0–1</strong><span class="bartrack" aria-hidden="true"><i style="width:{{ks}}"></i></span><b>{{ks}}</b><small>{{k1}} / {{pa1}}</small></div>
+    <div class="rate-row"><strong>1–0</strong><span class="bartrack" aria-hidden="true"><i style="width:{{kb}}"></i></span><b>{{kb}}</b><small>{{k2}} / {{pa2}}</small></div>
+  </section>
+  <section class="box pad">
+    <h3>Hard-hit balls per batted ball</h3>
+    <div class="rate-row"><strong>0–1</strong><span class="bartrack" aria-hidden="true"><i style="width:{{hs}}"></i></span><b>{{hs}}</b><small>{{h1}} / {{b1}}</small></div>
+    <div class="rate-row"><strong>1–0</strong><span class="bartrack" aria-hidden="true"><i style="width:{{hb}}"></i></span><b>{{hb}}</b><small>{{h2}} / {{b2}}</small></div>
+  </section>
+</div>
+<p class="minor spacer">{{pa}} completed plate appearances and {{bb}} batted balls after 0–1 or 1–0. Excludes first-pitch endings and pitching changes.</p>)---"
+count_note <- r"---(
+<p class="minor">Each pitch counts once. Hover over a bar to see the counts included. Strike rates include balls put in play.</p>)---"
+contact_legend <- r"---(
+<div class="contact-legend" role="group" aria-label="Batted-ball categories">
+  <button type="button" data-trace="Below 95 mph" aria-pressed="true"><i></i>Below 95 mph</button>
+  <button type="button" data-trace="Other 95+ mph" aria-pressed="true"><i></i>Other 95+ mph</button>
+  <button type="button" data-trace="Barrel" aria-pressed="true"><i></i>Barrel</button>
+</div>)---"
+contact_note <- r"---(
+<p class="minor">The gold box highlights balls hit 95+ mph at 10°–30°. Diamonds mark barrels.</p>
+<p class="lead hit-note"><b>Hits on hard contact</b> &nbsp; {{hits_h}} / {{hard}} ({{pct_h}}) &nbsp; · &nbsp; <b>Below 95 mph</b> &nbsp; {{hits_s}} / {{soft}} ({{pct_s}})</p>)---"
+compare_panel <- function(ids) {
+  z <- compare_starts(ids)
+  stopifnot(nrow(z) == 2, all(z$bbe > 0))
+  fill_block(compare_html, ks = pct(z$k[1] / z$pa[1]), kb = pct(z$k[2] / z$pa[2]),
+    k1 = z$k[1], k2 = z$k[2], pa1 = z$pa[1], pa2 = z$pa[2],
+    hs = pct(z$hh[1] / z$bbe[1]), hb = pct(z$hh[2] / z$bbe[2]),
+    h1 = z$hh[1], h2 = z$hh[2], b1 = z$bbe[1], b2 = z$bbe[2],
+    pa = sum(z$pa), bb = sum(z$bbe))
+}
+contact_summary <- function(bb) {
+  hard <- sum(bb$hard)
+  soft <- nrow(bb) - hard
+  hits_h <- sum(bb$is_hit & bb$hard)
+  hits_s <- sum(bb$is_hit & !bb$hard)
+  fill_block(contact_note, hard = hard, soft = soft, hits_h = hits_h,
+    hits_s = hits_s, pct_h = pct(hits_h / hard), pct_s = pct(hits_s / soft))
+}
+count_view <- function(key) {
+  selected <- get_lines(key)
+  df <- filter(top, pitcher %in% selected$pitcher)
+  pitches <- filter(df, thrown)
+  first_pitch <- filter(pitches, balls == 0, strikes == 0)
+  ahead <- filter(pitches, strikes > balls)
+  two <- filter(pitches, strikes == 2)
+  bb <- filter(pitches, batted)
+  view(key,
+    h2(get_name(selected)),
+    p(class = "subhead", "How did a 0–1 start compare with a 1–0 start?"),
+    compare_panel(selected$pitcher),
+    div(class = "grid2 detail spacer",
+     div(class = "box", h3(class = "heading", "WPA by count"),
+       div(class = "pad",
+         div(class = "stats trio",
+           fraction_stat("First-pitch strike", sum(first_pitch$type %in% c("S", "X")), nrow(first_pitch)),
+           fraction_stat("Ahead strike %", sum(ahead$type %in% c("S", "X")), nrow(ahead)),
+           fraction_stat("Putaway rate", sum(two$is_k), nrow(two))),
+         div(class = "chart count-chart", build_count_plot(df)), HTML(count_note),
+         if (any(!df$thrown)) HTML(auto_note))),
+     div(class = "box", h3(class = "heading", paste("Batted-ball distribution ·", nrow(bb), "batted balls")),
+       div(class = "pad",
+         div(class = "stats trio",
+           fraction_stat("Hard-hit rate", sum(bb$hard), nrow(bb)),
+           fraction_stat("Line-drive rate", sum(bb$line_drive), nrow(bb)),
+           fraction_stat("Barrel rate", sum(bb$barrel), nrow(bb))),
+         HTML(contact_legend), div(class = "chart contact-chart", build_contact_plot(df)), contact_summary(bb)))))
+}
+div(class = "mil", lapply(keys, count_view))
+```
+
+# Definitions
+
+## Column
+
+```{r}
+#| label: definitions
+definitions_html <- r"---(
+<h2 class="page-title">Key Baseball &amp; Statcast Definitions</h2>
+<div class="grid3 terms">
+  <section class="box"><h3>WPA (Win Probability Added)</h3><p>How much each pitch increases or decreases the Brewers’ chances of winning the game.</p></section>
+  <section class="box"><h3>ERA (Earned Run Average)</h3><p>The average number of earned runs a pitcher allows per nine innings pitched. Lower is better.</p></section>
+  <section class="box"><h3>WHIP</h3><p>Walks plus hits allowed per inning pitched. It shows how well a pitcher keeps runners off base.</p></section>
+  <section class="box"><h3>BAA (Batting Average Against)</h3><p>Opponents’ batting average against a pitcher, calculated as hits allowed divided by official at-bats.</p></section>
+  <section class="box"><h3>Exit Velocity (EV)</h3><p>How fast the ball comes off the bat. A ball hit 95 mph or harder is considered hard-hit.</p></section>
+  <section class="box"><h3>Launch Angle (LA)</h3><p>The vertical angle, in degrees, at which the ball leaves the bat.</p></section>
+  <section class="box"><h3>Put-Away Rate</h3><p>The percentage of two-strike pitches that result in a strikeout.</p></section>
+  <section class="box"><h3>Barrel</h3><p>A ball hit at least 98 mph with an ideal launch angle for that exit velocity.</p></section>
+  <section class="box"><h3>Spin Rate (rpm)</h3><p>How fast a pitch spins, measured in revolutions per minute.</p></section>
+</div>)---"
+div(class = "mil", HTML(definitions_html))
+```
+
+# Resources
+
+## Column
+
+```{r}
+#| label: resources
+resources_html <- r"---(
+<h2 class="page-title">Resources Used &amp; References</h2>
+<div class="grid2 credits">
+  <section class="box"><h3 class="heading">Resources Used</h3>
+    <div class="pad prose">
+      <p>The pitch-by-pitch data came from MLB Statcast through <strong><a href="https://baseballsavant.mlb.com/statcast_search" target="_blank" rel="noopener">Baseball Savant</a></strong>. The <a href="https://www.mlb.com/brewers/stats/pitching/postseason-cumulative" target="_blank" rel="noopener">Brewers’ postseason pitching stats</a> provided innings pitched and earned runs.</p>
+      <p><strong>R Packages: </strong>I used several R packages such as: <code>ggplot2</code>, <code>plotly</code>, <code>dplyr</code>, <code>tidyr</code>, <code>bslib</code> (for the layout), <code>htmltools</code> (rendering HTML file), and <code>base64enc</code> (adding images to HTML file).</p>
+      <div class="ai"><p><strong>Disclaimer: </strong>I had a very specific goal in mind with this project. In order to accomplish this, I heavily relied on Gemini to write code for me that we have not learned in this class. I asked very specific questions once I had cleaned my data, and built rough drafts of the visualizations that I wanted to include. One question I asked was “Write me code so that you can click on each pitcher’s face in order to see their individual stats instead of the team stats.” I also used Gemini to fix any issues with the display I had, like window sizing, or text placement. This made my code over-engineered but taught me how to interact with AI more thoroughly.</p>
+        <p>OpenAI ChatGPT helped refine the questions, check the statistics and revise the code and HTML in this version.</p></div>
+    </div>
+  </section>
+  <section class="box"><h3 class="heading">References</h3>
+    <div class="pad prose refs">
+      <p>ESPN. (2026). <em>Milwaukee Brewers MLB roster</em> [Photographs]. ESPN. <a href="https://espn.com" target="_blank" rel="noopener">https://espn.com</a></p>
+      <p>Google. (2026). <em>Gemini</em> (December 15, 2026 Generative AI Chat) [Large language model]. Google. <a href="https://google.com" target="_blank" rel="noopener">https://google.com</a></p>
+      <p>Kuhagen, C. (2026, October 28). <em>Brewers World Series champions! See celebration, trophy photos</em> [Photograph gallery]. Milwaukee Journal Sentinel. <a href="https://jsonline.com" target="_blank" rel="noopener">https://jsonline.com</a></p>
+      <p>Major League Baseball. (2026). <em>Statcast Search</em>. Baseball Savant. <a href="https://mlb.com" target="_blank" rel="noopener">https://mlb.com</a></p>
+      <p>OpenAI. (2026). <em>ChatGPT 6.3</em> (December 18, 2026 Generative AI Chat) [Large language model]. OpenAI. <a href="https://chatgpt.com" target="_blank" rel="noopener">https://chatgpt.com</a></p>
+    </div>
+  </section>
+</div>)---"
+div(class = "mil", HTML(resources_html))
+```
